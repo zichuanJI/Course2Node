@@ -1,6 +1,6 @@
 # Course2Node 🧠✨
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Node.js 20+](https://img.shields.io/badge/node-20+-green.svg)](https://nodejs.org/)
 [![ReactFlow](https://img.shields.io/badge/UI-ReactFlow-ff007f.svg)](https://reactflow.dev/)
@@ -250,6 +250,6 @@ cd frontend && npm run build
 
 ## 📄 许可证 (License)
 
-本项目采用 [MITNC-1.0](LICENSE)。其他贡献者此前按 [MIT 许可证](licenses/MIT.txt) 提交的内容仍适用原条款。
+本项目采用 [MITNC-1.1](LICENSE)。其他贡献者此前按 [MIT 许可证](licenses/MIT.txt) 提交的内容仍适用原条款。
 
 *Built with ❤️ for better learning experiences.*
